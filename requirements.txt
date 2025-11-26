@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+Pillow
+matplotlib
+openai>=1.0.0
